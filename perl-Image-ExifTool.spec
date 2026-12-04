@@ -3,7 +3,7 @@
 Summary:	Read and write meta information
 
 Name:		perl-%{modname}
-Version:	13.61
+Version:	13.65
 Release:	1
 License:	GPLv2
 Group:		Development/Perl
